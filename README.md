@@ -1,3 +1,20 @@
-# web--main
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-สร้างด้วย **OmniCode Studio** — รองรับการแก้ไขทุกไฟล์, Live Preview, และ 1-Click Auto-Deploy ไปยัง Cloudflare Pages ผ่าน GitHub REST API.
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/14f8a0f8-b246-41ee-9066-a4a982fb2452
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

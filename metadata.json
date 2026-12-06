@@ -1,0 +1,6 @@
+{
+  "name": "OmniCode Studio",
+  "description": "Personal AI App Builder with n8n System Flow Map, AI Copilot, multi-file .ZIP workspace, 1-click Auto-Deploy to Cloudflare Pages via GitHub, and 2-tier PromptPay subscription billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
